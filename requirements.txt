@@ -1,0 +1,38 @@
+# GPU Support (CUDA 12.1)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+torchaudio
+
+# Data Manipulation
+pandas
+numpy<2.0.0
+
+# YouTube Scraping
+google-api-python-client
+isodate
+python-dotenv
+
+# NLP & Preprocessing
+nltk
+spacy
+
+# Text Representation & Clustering
+scikit-learn
+gensim
+sentence-transformers
+
+# Topic Modeling
+bertopic
+umap-learn
+hdbscan
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# Utilities
+tqdm
+openpyxl
+jupyter
